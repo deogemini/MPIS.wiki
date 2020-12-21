@@ -1,6 +1,5 @@
-Welcome to the MemberOfParliament wiki!
 
-Functional Requirements
+**FUNCTIONAL REQUIREMENTS**
 1. A citizen should be able to register to the system according to their respective constituency.
 2. A citizen should be able to send his or her claim, ideas, and compliments to his or her Member of parliament.
 3. A citizen should be able to see feedback from his or her member of parliament.
