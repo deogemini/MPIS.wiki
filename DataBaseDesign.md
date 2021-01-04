@@ -7,5 +7,4 @@ Member of parliament system will have 6 Normalized Tables on its Database namely
 6. Mwananchi
 
 Of which are related to each other As shown in the picture below 
-![DataBaseDesign]
-(https://www.mediafire.com/file/30fqcxm6v6nzgyq/image.png/file)
+![alt](https://www.mediafire.com/file/30fqcxm6v6nzgyq/image.png/file)
