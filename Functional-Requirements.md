@@ -7,5 +7,7 @@
 5. A member of parliament should be able to see claims, ideas, and compliments from his or her citizens.
 6. A member of parliament should be able to give feedback regards compliments and claims from citizens.
 7. An Admin of the system should be able to register the new member of parliament in the respective workspace of the constituency. 
+8. An Admin of the system should be able to register all constituencies of the new expected parliament after the general election.
+
 
 
