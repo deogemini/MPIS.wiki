@@ -10,8 +10,8 @@
  --Also not all citizens can be able to use the system due to different factors such as unfamiliarity with using web applications or even using smartphones.
 
 2.The following are the ways to manage the risks outlined above
--- Re assign the task to another team member with the skills and comptence or adjust the scheduled delivery deadline.
---The use of Teleconferencing application such as Zoom for holding project meeting.
---Backing up of the project using tool such as github.google drive or one drive.
---Declaring a conflict of interest so that measure can be taken to avoid poor perfomance of task. 
---Also integrating the system with grammarly for cheking the word typed by user of the system.  
+* Reassign the task to another team member with the skills and competence or adjust the scheduled delivery deadline.
+* The use of Teleconferencing applications such as Zoom for holding project meetings.
+* Backing up of the project using tools such as GitHub. google drive or one drive.
+* Declaring a conflict of interest so that measures can be taken to avoid poor performance of the task. 
+* Also integrating the system with Grammarly for checking the word typed by a user of the system.  
