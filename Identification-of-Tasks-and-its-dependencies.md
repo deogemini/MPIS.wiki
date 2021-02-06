@@ -24,5 +24,10 @@
 1. Advertising the system and teaching stakeholders on how to use the system.
 
  TASK DEPENDENCIES:
+1.T4 DPENDS ON T3 AND T5.
+1.T13 DEPENDS ON T11.
+1.T14 DEPENDS ON T13.
+1.T16 DEPENDS ON T15.
+1.T18 DEPENDS ON 
 
 
