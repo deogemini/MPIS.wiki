@@ -1,0 +1,28 @@
+1. TO IDENTIFY TASKS AND THOSE WHICH ARE DEPENDS FROM EACH OTHER.
+1. TASKS:
+1. Identification of project title.
+1. preparation of proposal.
+1. Requirement gathering.
+1. Database designing
+1. Workflow designing
+1. Use case designing
+1. Architectural designing
+1. Interface designing
+1. Creating homepage of the system for all stakeholders.
+1. Creating a registration system for citizens.
+1. Creating a system for citizens to log in and logout.
+1. Creating a system for citizens to view feedback and post their compliments to their respective member of parliament
+1. Creating login and logout system for the member of parliament.
+1. Creating a system for the member of parliament to view and give feedback to the compliments to citizens.
+1. Creating an admin dashboard system
+1. Creating a status system (this will show if the compliments are already solved, are on progress r are already posted to the system, for both citizens and members of parliament.
+1. Creating an authentication system.
+1. Creating an analysis system
+1. Implementation of security issues in our system.
+1. Unit testing of our system
+1. Installation of the system to an online server.
+1. Advertising the system and teaching stakeholders how to use the system.
+
+
+
+
